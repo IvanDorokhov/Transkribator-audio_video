@@ -34,9 +34,6 @@ ENV/
 *~
 
 # Выходные файлы транскрибации
-*.json
-*.txt
-*.md
 *_cleaned.wav
 *_summary.md
 *_tagged.json
@@ -57,3 +54,4 @@ ENV/
 Thumbs.db
 
 uploads/*
+outputs/*
