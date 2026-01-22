@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Выходные файлы
+uploads/
+outputs/
+# Исключаем только результаты обработки, но НЕ requirements.txt
+*_tagged.json
+*_summary.md
+*_cleaned.wav
+# Исключаем временные JSON файлы результатов (но не requirements.txt)
+# *.json - убрано, так как может понадобиться для работы
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Документация (опционально)
+# README.md
+# QUICKSTART.md
+
+# Временные файлы
+*.tmp
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+

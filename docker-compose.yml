@@ -1,0 +1,26 @@
+services:
+  transcriber:
+    build: .
+    container_name: audio-transcriber
+    ports:
+      - "5000:5000"
+    volumes:
+      # Монтируем папки для сохранения результатов
+      - ./uploads:/app/uploads
+      - ./outputs:/app/outputs
+      # Опционально: монтируем папку с моделями для кеширования
+      # Раскомментируйте следующую строку для кеширования моделей Whisper
+      # - ~/.cache/whisper:/root/.cache/whisper
+    environment:
+      - FLASK_ENV=production
+      - PYTHONUNBUFFERED=1
+    # Ограничения ресурсов (опционально, настройте под ваше железо)
+    deploy:
+      resources:
+        limits:
+          memory: 8G
+        reservations:
+          memory: 4G
+    # Перезапуск при сбое
+    restart: unless-stopped
+
